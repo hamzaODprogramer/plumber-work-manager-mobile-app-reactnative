@@ -13,22 +13,17 @@ export default function TabLayout() {
         headerShown: false,
         tabBarStyle: {
           backgroundColor: Colors.surface,
-          borderTopWidth: 0,
-          elevation: 10,
-          shadowColor: '#000',
-          shadowOffset: { width: 0, height: -2 },
-          shadowOpacity: 0.05,
-          shadowRadius: 10,
-          height: 60,
+          borderTopWidth: 1,
+          borderTopColor: Colors.border,
+          height: 65,
           paddingBottom: 8,
           paddingTop: 8,
-          borderRadius: 30, // For the floating effect matching mockups
-          position: 'absolute',
-          bottom: 20,
-          left: 20,
-          right: 20,
         },
-        tabBarShowLabel: false, // According to mockup, tabs don't show labels
+        tabBarShowLabel: true,
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: '500',
+        }
       }}>
       <Tabs.Screen
         name="index"
